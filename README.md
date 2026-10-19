@@ -37,7 +37,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="./chip-building.svg" alt="Building"><br><br>An event ticketing platform with a Flask backend and a React frontend</td>
+<td width="33%" valign="top"><img src="./chip-building.svg" alt="Building"><br><br>Soko, my final-year project: explainable stock-trend guidance for young NSE investors</td>
 <td width="33%" valign="top"><img src="./chip-studying.svg" alt="Studying"><br><br>Explainable AI</td>
 <td width="33%" valign="top"><img src="./chip-curious.svg" alt="Curious about"><br><br>Homelabbing</td>
 </tr>
@@ -80,11 +80,46 @@
 
 <br>
 
-<img src="./section-04.svg" alt="04. Latest build" width="100%">
+<img src="./section-04.svg" alt="04. Projects" width="100%">
 
-<a href="https://cheropsreadingcorner-13fm.vercel.app/"><img src="./project-reading-corner.svg" alt="Cherop's Reading Corner, part library, part scrapbook. A site with a Shelf, a Blog and an About page. Click to open." width="100%"></a>
-
-A personal book site: a shelf of everything I own, am reading, want to read and have finished, plus a blog where each finished book becomes a review.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Soko</h3>
+<sub><b>Final-year project · 2026</b></sub>
+<br><br>
+Explainable stock-trend guidance for young NSE investors. An Android app and Flask API that predict next-day trends for NSE stocks and explain each prediction in plain language using SHAP.
+<br><br>
+<sub><code>Android</code> · <code>Flask</code> · <code>SHAP</code></sub>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://tumatiko.vercel.app/">Tumatiko</a></h3>
+<sub><b>Event ticketing platform · 2025</b></sub>
+<br><br>
+A full-stack event ticketing platform. Organisers create events and sell tickets, and attendees buy them online.
+<br><br>
+<sub><code>React</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>Flask</code></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://cheropsreadingcorner-13fm.vercel.app/">Cherop's Reading Corner</a></h3>
+<sub><b>Personal reading site · 2026</b></sub>
+<br><br>
+A full-stack site with a bookshelf, reviews and a blog. Visitors can browse the shelf and recommend books.
+<br><br>
+<sub><code>Full-stack</code> · <code>Vercel</code></sub>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://theivyleague-dev.vercel.app/">The Ivy League</a></h3>
+<sub><b>Personal portfolio · 2025</b></sub>
+<br><br>
+The responsive portfolio site I designed and built to showcase my work.
+<br><br>
+<sub><code>Responsive web</code> · <code>Vercel</code></sub>
+</td>
+</tr>
+</table>
 
 <br>
 
