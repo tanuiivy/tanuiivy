@@ -6,9 +6,12 @@
 
 <table>
 <tr>
-<td width="33%"><a href="https://github.com/tanuiivy"><img src="./link-github.svg" alt="GitHub: tanuiivy" width="100%"></a></td>
-<td width="33%"><a href="https://www.linkedin.com/in/ivy-tanui/"><img src="./link-linkedin.svg" alt="LinkedIn: ivy-tanui" width="100%"></a></td>
-<td width="33%"><a href="mailto:ivycherop0@gmail.com"><img src="./link-email.svg" alt="Email: ivycherop0@gmail.com" width="100%"></a></td>
+<td width="50%"><a href="https://theivyleague-dev.vercel.app/"><img src="./link-portfolio.svg" alt="Portfolio: The Ivy League" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/tanuiivy"><img src="./link-github.svg" alt="GitHub: tanuiivy" width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://www.linkedin.com/in/ivy-tanui/"><img src="./link-linkedin.svg" alt="LinkedIn: ivy-tanui" width="100%"></a></td>
+<td width="50%"><a href="mailto:ivycherop0@gmail.com"><img src="./link-email.svg" alt="Email: ivycherop0@gmail.com" width="100%"></a></td>
 </tr>
 </table>
 
@@ -37,7 +40,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="./chip-building.svg" alt="Building"><br><br>An event ticketing platform with a Flask backend and a React frontend</td>
+<td width="33%" valign="top"><img src="./chip-building.svg" alt="Building"><br><br>Tumatiko, an event ticketing platform with a Flask backend and a React frontend</td>
 <td width="33%" valign="top"><img src="./chip-studying.svg" alt="Studying"><br><br>Explainable AI</td>
 <td width="33%" valign="top"><img src="./chip-curious.svg" alt="Curious about"><br><br>Homelabbing</td>
 </tr>
@@ -80,11 +83,15 @@
 
 <br>
 
-<img src="./section-04.svg" alt="04. Latest build" width="100%">
+<img src="./section-04.svg" alt="04. Projects" width="100%">
 
 <a href="https://cheropsreadingcorner-13fm.vercel.app/"><img src="./project-reading-corner.svg" alt="Cherop's Reading Corner, part library, part scrapbook. A site with a Shelf, a Blog and an About page. Click to open." width="100%"></a>
 
 A personal book site: a shelf of everything I own, am reading, want to read and have finished, plus a blog where each finished book becomes a review.
+
+<a href="https://tumatiko.vercel.app/"><img src="./project-tumatiko.svg" alt="Tumatiko, a full-stack event ticketing platform built for attendees and organisers. Click to open." width="100%"></a>
+
+An event ticketing platform. Attendees discover events and buy tickets; organisers get ID verification, payouts and a revenue dashboard.
 
 <br>
 
