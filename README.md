@@ -89,7 +89,7 @@
 
 A personal book site: a shelf of everything I own, am reading, want to read and have finished, plus a blog where each finished book becomes a review.
 
-<a href="https://tumatiko.vercel.app/"><img src="./project-tumatiko.svg" alt="Tumatiko, a full-stack event ticketing platform built for attendees and organisers. Click to open." width="100%"></a>
+<a href="[https://tumatiko.vercel.app/](https://tumatiko.com/)"><img src="./project-tumatiko.svg" alt="Tumatiko, a full-stack event ticketing platform built for attendees and organisers. Click to open." width="100%"></a>
 
 An event ticketing platform. Attendees discover events and buy tickets; organisers get ID verification, payouts and a revenue dashboard.
 
